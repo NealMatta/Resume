@@ -145,7 +145,7 @@ Sidebar
 }
 
 #skills {
-	margin-top: 0.15in;
+	margin-top: 0;
 }
 
 /*=============================================================================
@@ -185,7 +185,6 @@ section .heading::after {
 }
 .project {
 	width: 33%;
-	height: 110px;
 }
 .project:not(:last-child) {
 	margin-right: 10px;
@@ -228,4 +227,12 @@ Other Things
 
 #education-padding {
 	padding-top: 50px;
+}
+
+#education-sidebar p {
+	margin-bottom: 8px;
+}
+
+#education-sidebar p:last-child {
+	margin-bottom: 0;
 }
